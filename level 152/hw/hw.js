@@ -401,4 +401,3 @@ console.log(raisedSalaries)
 // 12. მიიღეთ ყველა ფეხბურთელი, რომელიც ან თავდამსხმელია, ან ნახევარმცველი, მაგრამ ტრავმირებული არ არის.
 const healthyAttackAndMid = players.filter(player => (player.position === "Forward" || player.position === "Midfielder") && !player.injured)
 console.log(healthyAttackAndMid)
-56
